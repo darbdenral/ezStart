@@ -31,15 +31,22 @@ To set one up, click **Add widget** and choose **Twitch live**, **Kick live** or
 
 ezStart isn't in the Chrome Web Store, so you add it by hand:
 
-1. On this page, click **Code**, then **Download ZIP**, and unzip it somewhere you'll keep it.
+1. Under **Releases** on the right of this page, open the latest release and download its **ezStart** ZIP file. Unzip it somewhere you'll keep it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top right).
-4. Click **Load unpacked** and choose the `dist` folder.
+4. Click **Load unpacked** and choose the unzipped **ezStart** folder.
 5. Open a new tab.
+
+You can also click **Code**, then **Download ZIP**, and choose the `dist` folder in step 4. That gets the newest changes, which may not be in a release yet.
 
 Keep the folder where it is, because Chrome loads ezStart from there.
 
 **To update:** export a backup from Preferences first. Then replace the files in the same folder with the new ones and click the reload button on ezStart at `chrome://extensions`. Don't remove the extension, because that deletes your saved data.
+
+**See ezStart in more places:** ezStart replaces the new tab page, and Chrome can show that page in other places too. Open Chrome's **Settings**, then:
+
+- **Home button:** under **Appearance**, turn on **Show home button** and choose **New Tab page**.
+- **When Chrome starts:** under **On startup**, choose **Open the New Tab page**.
 
 ## How to use it
 

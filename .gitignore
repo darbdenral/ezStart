@@ -12,3 +12,6 @@ future_widget_ideas.md
 
 # Not needed: the build uses Babel from npm
 vendor/babel.min.js
+
+# Release downloads, attached on GitHub instead
+release/
