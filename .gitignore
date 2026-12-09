@@ -1,0 +1,14 @@
+node_modules/
+*.log
+.env*
+.DS_Store
+Thumbs.db
+.claude/settings.local.json
+
+# Local leftovers, not part of ezStart
+scratch/
+uploads/
+future_widget_ideas.md
+
+# Not needed: the build uses Babel from npm
+vendor/babel.min.js
